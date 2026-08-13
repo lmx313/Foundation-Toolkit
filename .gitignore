@@ -1,0 +1,72 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model files & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+models/
+checkpoints/
+weights/
+
+# Data files
+data/
+datasets/
+*.csv
+*.json
+!config/*.json
+!config/*.yaml
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# TensorBoard
+runs/
+tensorboard/
+
+# HuggingFace cache
+.cache/
+hf_cache/
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Dify / Coze local data
+.dify/
+.coze/
